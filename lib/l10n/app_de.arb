@@ -1,0 +1,16 @@
+{
+  "appTitle": "Meine Anmeldung",
+  "loginHint": "Benutzername",
+  "passwordHint": "Passwort",
+  "loginButton": "Anmelden",
+  "loginError": "Falscher Benutzername oder Passwort",
+  "greeting": "Willkommen!",
+  "currentLanguageInfo": "Aktuelle Sprache: Deutsch",
+  "appDescription": "Diese App demonstriert die Lokalisierung in Flutter.",
+  "settingsTitle": "Einstellungen",
+  "selectLanguage": "Sprache wählen",
+  "languageRu": "Russisch",
+  "languageEn": "Englisch",
+  "languageDe": "Deutsch",
+  "languageZh": "Chinesisch"
+}

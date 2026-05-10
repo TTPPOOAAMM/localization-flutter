@@ -1,0 +1,16 @@
+{
+  "appTitle": "My Application",
+  "loginHint": "Username",
+  "passwordHint": "Password",
+  "loginButton": "Login",
+  "loginError": "Invalid username or password",
+  "greeting": "Welcome!",
+  "currentLanguageInfo": "Current language: English",
+  "appDescription": "This app demonstrates localization in Flutter.",
+  "settingsTitle": "Settings",
+  "selectLanguage": "Select language",
+  "languageRu": "Russian",
+  "languageEn": "English",
+  "languageDe": "German",
+  "languageZh": "Chinese"
+}

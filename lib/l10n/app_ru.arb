@@ -1,0 +1,16 @@
+{
+  "appTitle": "Мое Приложение",
+  "loginHint": "Логин",
+  "passwordHint": "Пароль",
+  "loginButton": "Войти",
+  "loginError": "Неверный логин или пароль",
+  "greeting": "Добро пожаловать!",
+  "currentLanguageInfo": "Текущий язык: Русский",
+  "appDescription": "Это приложение демонстрирует работу локализации во Flutter.",
+  "settingsTitle": "Настройки",
+  "selectLanguage": "Выберите язык",
+  "languageRu": "Русский",
+  "languageEn": "Английский",
+  "languageDe": "Немецкий",
+  "languageZh": "Китайский"
+}

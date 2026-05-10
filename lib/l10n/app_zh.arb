@@ -1,0 +1,16 @@
+{
+  "appTitle": "我的申请",
+  "loginHint": "用户名",
+  "passwordHint": "密码",
+  "loginButton": "登录",
+  "loginError": "用户名或密码无效",
+  "greeting": "欢迎！",
+  "currentLanguageInfo": "当前语言：中文",
+  "appDescription": "此应用程序演示了 Flutter 中的本地化。",
+  "settingsTitle": "设置",
+  "selectLanguage": "选择语言",
+  "languageRu": "俄语",
+  "languageEn": "英语",
+  "languageDe": "德语",
+  "languageZh": "中文"
+}
